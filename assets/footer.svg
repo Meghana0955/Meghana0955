@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140">
+  <defs><linearGradient id="w" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#D9D3C6"/><stop offset="1" stop-color="#F2EFE9"/></linearGradient></defs>
+  <style>
+    .w1{animation:s 9s linear infinite}.w2{animation:s 14s linear infinite reverse}
+    @keyframes s{from{transform:translateX(0)}to{transform:translateX(-500px)}}
+    .t{font:italic 400 20px Georgia,'Times New Roman',serif;fill:#3A3631}
+  </style>
+  <g class="w2" opacity=".55"><path d="M0 70 Q125 30 250 70 T500 70 T750 70 T1000 70 T1250 70 T1500 70 V140 H0Z" fill="url(#w)"/></g>
+  <g class="w1" opacity=".9"><path d="M0 90 Q125 55 250 90 T500 90 T750 90 T1000 90 T1250 90 T1500 90 V140 H0Z" fill="#E6E2D9"/></g>
+  <text class="t" x="500" y="118" text-anchor="middle">Thanks for stopping by — let's build something together.</text>
+</svg>

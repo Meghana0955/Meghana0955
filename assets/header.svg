@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Meghana N — Solution design, RAG, API integration, computer vision">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6F3EC"/>
+      <stop offset="1" stop-color="#E6E2D9"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#131110" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#131110"/>
+      <stop offset="1" stop-color="#131110" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .name{font:600 78px Georgia,'Times New Roman',serif;fill:#131110;letter-spacing:-1px}
+    .name i{font-style:italic}
+    .tag{font:500 13px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#6B665E;letter-spacing:5px}
+    .role{font:italic 400 26px Georgia,'Times New Roman',serif;fill:#3A3631;opacity:0}
+    .meta{font:500 11px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#6B665E;letter-spacing:3px}
+    .b1{animation:d1 14s ease-in-out infinite}
+    .b2{animation:d2 17s ease-in-out infinite}
+    .b3{animation:d3 20s ease-in-out infinite}
+    .up{opacity:0;animation:up 1.2s cubic-bezier(.22,1,.36,1) .2s forwards}
+    .up2{opacity:0;animation:up 1.2s cubic-bezier(.22,1,.36,1) .6s forwards}
+    .rule{transform-box:fill-box;transform-origin:center;transform:scaleX(0);animation:grow 1.4s ease .9s forwards}
+    .r1{animation:cycle 12s infinite 1.6s}
+    .r2{animation:cycle 12s infinite 4.6s}
+    .r3{animation:cycle 12s infinite 7.6s}
+    .r4{animation:cycle 12s infinite 10.6s}
+    .dot{animation:pulse 2.4s ease-in-out infinite}
+    @keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(90px,30px)}}
+    @keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(-110px,-24px)}}
+    @keyframes d3{0%,100%{transform:translate(0,0)}50%{transform:translate(50px,-40px)}}
+    @keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+    @keyframes grow{to{transform:scaleX(1)}}
+    @keyframes cycle{0%{opacity:0;transform:translateY(10px)}6%,22%{opacity:1;transform:none}28%,100%{opacity:0;transform:translateY(-10px)}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+  </style>
+  <rect width="1000" height="300" rx="24" fill="url(#bg)"/>
+  <g filter="url(#blur)">
+    <circle class="b1" cx="170" cy="90" r="105" fill="#D9D3C6"/>
+    <circle class="b2" cx="860" cy="230" r="120" fill="#CFC8B9"/>
+    <circle class="b3" cx="560" cy="60" r="80" fill="#EFEBE2"/>
+  </g>
+  <text class="meta" x="40" y="46">PORTFOLIO · 2026</text>
+  <circle class="dot" cx="892" cy="42" r="4" fill="#3C8D5A"/>
+  <text class="meta" x="906" y="46">OPEN TO WORK</text>
+  <g text-anchor="middle">
+    <text class="name up" x="500" y="150">Meghana <tspan font-style="italic" fill="#6B665E">N</tspan></text>
+    <rect class="rule" x="380" y="172" width="240" height="1.5" fill="url(#line)"/>
+    <text class="tag up2" x="500" y="204">SOLUTION DESIGN · RAG · APIS · COMPUTER VISION</text>
+    <text class="role r1" x="500" y="258">I turn requirements into working systems.</text>
+    <text class="role r2" x="500" y="258">I build RAG apps that cite their sources.</text>
+    <text class="role r3" x="500" y="258">I integrate APIs and ship to production.</text>
+    <text class="role r4" x="500" y="258">I teach machines to see defects.</text>
+  </g>
+</svg>

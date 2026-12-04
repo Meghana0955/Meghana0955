@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header-v2.svg" alt="Meghana N — Solution design, RAG, API integration, computer vision" width="100%"/>
+<img src="assets/header-v3.svg" alt="Meghana N — Solution design, RAG, API integration, computer vision" width="100%"/>
 
 <br/>
 
@@ -21,15 +21,12 @@ I'm a **final-year Computer Science Engineering (Data Science)** student at **Da
 
 I focus on **technical solution design**: translating requirements into working systems, integrating third-party APIs and deploying to production with Python and FastAPI. I've gathered requirements directly from customers in the field and presented proof-of-concept solutions at national and international hackathons.
 
-> 🎯 **Seeking a Junior Solutions Architect Intern role.**
-
 <img src="assets/divider.svg" alt="" width="100%"/>
 
 ## 🌱 Currently
 
 | | |
 |---|---|
-| 🔭 **Looking for** | A Junior Solutions Architect internship — designing solutions, integrating APIs and shipping to production |
 | 🛠️ **Building** | Retrieval-augmented and data-agent systems — hybrid search with pgvector, and reliability scoring for LLM-generated analysis |
 | 🎨 **Polishing** | My [portfolio website](https://meghana-s-portfolio-seven.vercel.app) — Next.js 15, Tailwind CSS and GSAP |
 | 🤝 **Open to** | Collaborating on RAG, API-integration and computer-vision projects |

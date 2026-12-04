@@ -46,8 +46,6 @@
     <circle class="b3" cx="560" cy="60" r="80" fill="#EFEBE2"/>
   </g>
   <text class="meta" x="44" y="50">PORTFOLIO  ·  2026</text>
-  <text class="meta" x="956" y="50" text-anchor="end">OPEN TO WORK</text>
-  <circle class="dot" cx="836" cy="46.5" r="4" fill="#3C8D5A"/>
   <g text-anchor="middle">
     <text class="up" x="500" y="152"><tspan class="name">Meghana </tspan><tspan class="nI">N</tspan></text>
     <rect class="rule" x="380" y="176" width="240" height="1.5" fill="url(#line)"/>

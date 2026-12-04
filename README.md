@@ -216,10 +216,15 @@ Computer-vision platform with gaze and face analysis, audio monitoring and risk 
 
 <div align="center">
 
-<img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Meghana0955&show_icons=true&hide_border=true&title_color=6B665E&text_color=8B857A&icon_color=6B665E&bg_color=00000000"/>
-<img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meghana0955&layout=compact&hide_border=true&title_color=6B665E&text_color=8B857A&bg_color=00000000"/>
+<img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Meghana0955&theme=default&hide_border=true&border_radius=16&background=F2EFE9&ring=6B665E&fire=6B665E&currStreakLabel=131110&sideLabels=6B665E&currStreakNum=131110&sideNums=131110&dates=8B857A"/>
+<img height="170" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Meghana0955&theme=default"/>
 
-<img alt="Contribution graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Meghana0955&bg_color=00000000&color=8B857A&line=6B665E&point=6B665E&area=true&hide_border=true"/>
+<img height="170" alt="Top languages by repos" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Meghana0955&theme=default"/>
+<img height="170" alt="Top languages by commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Meghana0955&theme=default"/>
+
+<br/><br/>
+
+<img alt="Contribution calendar" width="100%" src="https://ghchart.rshah.org/6B665E/Meghana0955"/>
 
 </div>
 

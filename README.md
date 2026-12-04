@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Meghana N — Solution design, RAG, API integration, computer vision" width="100%"/>
+<img src="assets/header-v2.svg" alt="Meghana N — Solution design, RAG, API integration, computer vision" width="100%"/>
 
 <br/>
 
@@ -228,4 +228,4 @@ Computer-vision platform with gaze and face analysis, audio monitoring and risk 
 
 </div>
 
-<img src="assets/footer.svg" alt="" width="100%"/>
+<img src="assets/footer-v2.svg" alt="" width="100%"/>
